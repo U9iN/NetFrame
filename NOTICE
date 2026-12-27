@@ -1,0 +1,20 @@
+luci-theme-netframe (NetFrame Theme for OpenWrt LuCI)
+Copyright 2026 U9iN (https://github.com/U9iN/luci-theme-netframe)
+
+This product is licensed under the Apache License, Version 2.0.
+
+Third-Party Components and Attributions:
+1. luci-theme-proton2025
+   Base layout, ucode templates, and core LuCI stylesheet derived from
+   luci-theme-proton2025 by ChesterGoodiny:
+   https://github.com/ChesterGoodiny/luci-theme-proton2025
+   Licensed under the Apache License, Version 2.0.
+
+2. xterm.js & @xterm/addon-fit
+   https://github.com/xtermjs/xterm.js
+   Licensed under the MIT License.
+
+3. Bundled Offline Fonts:
+   - Inter (SIL Open Font License 1.1)
+   - JetBrains Mono (SIL Open Font License 1.1)
+   - Exo 2 (SIL Open Font License 1.1)
