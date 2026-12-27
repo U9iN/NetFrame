@@ -1,0 +1,11 @@
+{
+	"luci-theme-netframe": {
+		"description": "Grant UCI access for NetFrame Theme settings",
+		"read": {
+			"uci": [ "netframe" ]
+		},
+		"write": {
+			"uci": [ "netframe" ]
+		}
+	}
+}
