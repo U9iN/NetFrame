@@ -1,12 +1,12 @@
 #!/bin/sh
-# Standalone installer for luci-theme-netframe (NetFrame)
+# Standalone installer for NetFrame (luci-theme-netframe)
 # Usage (local checkout):  sh install.sh
-# Usage (one-liner):       wget -qO- https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/install.sh | sh
+# Usage (one-liner):       wget -qO- https://raw.githubusercontent.com/U9iN/NetFrame/main/install.sh | sh
 set -eu
 
 THEME_SLUG="netframe"
 THEME_LABEL="NetFrame"
-REPO_URL="https://github.com/U9iN/luci-theme-${THEME_SLUG}/archive/refs/heads/main.tar.gz"
+REPO_URL="https://github.com/U9iN/NetFrame/archive/refs/heads/main.tar.gz"
 SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" 2>/dev/null && pwd || pwd)"
 TMP_DIR=""
 trap '[ -n "$TMP_DIR" ] && rm -rf "$TMP_DIR"' EXIT INT TERM
@@ -25,7 +25,7 @@ else
         wget -qO "$TMP_DIR/repo.tar.gz" "$REPO_URL"
     fi
     tar -xzf "$TMP_DIR/repo.tar.gz" -C "$TMP_DIR"
-    SRC_DIR="$(find "$TMP_DIR" -maxdepth 1 -type d -name "luci-theme-${THEME_SLUG}*" | head -n 1)"
+    SRC_DIR="$(find "$TMP_DIR" -mindepth 1 -maxdepth 1 -type d | head -n 1)"
 fi
 
 if [ -z "$SRC_DIR" ] || [ ! -d "$SRC_DIR/htdocs/luci-static/${THEME_SLUG}" ]; then
@@ -34,7 +34,13 @@ if [ -z "$SRC_DIR" ] || [ ! -d "$SRC_DIR/htdocs/luci-static/${THEME_SLUG}" ]; th
 fi
 
 echo "Installing ${THEME_LABEL} (luci-theme-${THEME_SLUG})..."
-mkdir -p     "/www/luci-static/${THEME_SLUG}"     "/www/luci-static/resources/view/${THEME_SLUG}"     "/usr/share/ucode/luci/template/themes/${THEME_SLUG}"     "/usr/share/luci/menu.d"     "/usr/share/rpcd/acl.d"     "/etc/config"
+mkdir -p \
+    "/www/luci-static/${THEME_SLUG}" \
+    "/www/luci-static/resources/view/${THEME_SLUG}" \
+    "/usr/share/ucode/luci/template/themes/${THEME_SLUG}" \
+    "/usr/share/luci/menu.d" \
+    "/usr/share/rpcd/acl.d" \
+    "/etc/config"
 
 cp -a "$SRC_DIR/htdocs/luci-static/${THEME_SLUG}/." "/www/luci-static/${THEME_SLUG}/"
 cp -a "$SRC_DIR/ucode/template/themes/${THEME_SLUG}/." "/usr/share/ucode/luci/template/themes/${THEME_SLUG}/"

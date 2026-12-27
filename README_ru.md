@@ -43,13 +43,13 @@
 Выполните на роутере по SSH:
 
 ```sh
-wget -qO- https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/install.sh | sh
+wget -qO- https://raw.githubusercontent.com/U9iN/NetFrame/main/install.sh | sh
 ```
 
 Или через `curl`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/U9iN/NetFrame/main/install.sh | sh
 ```
 
 После установки обновите страницу LuCI с очисткой кэша (`Ctrl+Shift+R`). Настройки темы доступны в **Система → Система → Язык и тема** и в **Система → NetFrame Theme**.
@@ -57,7 +57,7 @@ curl -fsSL https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/insta
 ## Удаление
 
 ```sh
-wget -qO- https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/uninstall.sh | sh
+wget -qO- https://raw.githubusercontent.com/U9iN/NetFrame/main/uninstall.sh | sh
 ```
 
 ## Горячие клавиши

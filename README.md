@@ -43,13 +43,13 @@
 Run on your router via SSH:
 
 ```sh
-wget -qO- https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/install.sh | sh
+wget -qO- https://raw.githubusercontent.com/U9iN/NetFrame/main/install.sh | sh
 ```
 
 Or if you only have `curl`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/U9iN/NetFrame/main/install.sh | sh
 ```
 
 Then hard-refresh LuCI (`Ctrl+Shift+R`). Configure the theme in **System → System → Language and Style** or **System → NetFrame Theme**.
@@ -57,7 +57,7 @@ Then hard-refresh LuCI (`Ctrl+Shift+R`). Configure the theme in **System → Sys
 ## Uninstall
 
 ```sh
-wget -qO- https://raw.githubusercontent.com/U9iN/luci-theme-netframe/main/uninstall.sh | sh
+wget -qO- https://raw.githubusercontent.com/U9iN/NetFrame/main/uninstall.sh | sh
 ```
 
 ## Keyboard Shortcuts
